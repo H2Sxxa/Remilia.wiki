@@ -49,7 +49,15 @@ print(Demo().__x)
 
 ## Inject
 
-support At.INSERT,At.HEAD
+based on CodeOperator,not supported builtin method, although can open gc
+
+support At.INSERT,At.HEAD,At.END
+
+### EnumCOChar
+
+`EnumCOChar` 
+
+
 
 ### At.HEAD
 
